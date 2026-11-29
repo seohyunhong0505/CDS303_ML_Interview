@@ -405,4 +405,4 @@ Specific textbook pages and lecture slide numbers are provided in the footnotes.
 
 ChatGPT (OpenAI) was used to help draft and revise the answers and critiques, check calculations, organize references, and generate the AI responses included in the appendix.
 
-### Footnotes
+## Footnotes
