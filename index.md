@@ -1,7 +1,4 @@
----
 title: Five Machine Learning Interview Questions
-layout: default
----
 
 # Five Machine Learning Interview Questions
 
