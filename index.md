@@ -8,7 +8,7 @@ layout: default
 ### Applying What I Learned in CDS 303
 
 **Course:** CDS 303 - Scientific Data Mining  
-**Author:** [Your Name]  
+**Author:** Seohyun Hong 
 **Semester:** Fall 2026
 
 ---
