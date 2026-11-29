@@ -3,6 +3,7 @@
 ## Overview
 
 This project is an extra credit assignment for CDS 303: Scientific Data Mining.
+
 The purpose of this project is to answer five machine learning interview questions based on the concepts I learned in class. I used the course lecture materials and the textbook, Introduction to Data Mining by Tan et al.
 
 ## Topics
@@ -21,6 +22,7 @@ The purpose of this project is to answer five machine learning interview questio
 ## Blog Post
 
 The full answers, textbook references, and AI answer critique are available in my blog post.
+
 [Read my blog post](./index.md)
 
 ## Course Information
