@@ -400,8 +400,8 @@ CDS 303 - Scientific Data Mining, Fall 2026.
 - Week 4-2: Nearest Neighbor (`week4_2_knn-1.pdf`)
 - Week 6-1: Artificial Neural Networks (1) (`week6_1_ann(1).pdf`)
 - Week 11-1: Dimensionality reduction (`week11_1_dimensionality_reduction.pdf`)
-- Week 13-1: Cluster Analysis (1) (`week13_1_cluster_analysis (1).pdf`)
-- Week 13-2: Cluster Analysis (2) (`week13_2_cluster_analysis (2).pdf`)
+- Week 13-1: Cluster Analysis (`week13_1_cluster_analysis (1).pdf`)
+- Week 13-2: Cluster Analysis (`week13_2_cluster_analysis (2).pdf`)
 
 Specific textbook pages and lecture slide numbers are provided in the footnotes.
 
