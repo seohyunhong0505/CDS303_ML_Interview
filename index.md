@@ -183,7 +183,7 @@ After reducing the number of features, I would check the results again. For KNN,
 
 ### Question 5. PCA Before Classification
 
-> Walk me through using PCA before training a classifier: what preprocessing it needs, how you choose the number of components, and when it can hurt.
+Walk me through using PCA before training a classifier: what preprocessing it needs, how you choose the number of components, and when it can hurt.
 
 #### My Answer
 
