@@ -41,7 +41,6 @@ For improvement, I would try oversampling or undersampling on the training data.
 
 Finally, I would use validation data to compare the models. I would keep the original class distribution in a separate test set. (Tan et al., 2014, pp. 184, 186–187, 305)[^7] I want a model that actually finds fraud, not just a model with a high accuracy.
 
-### Footnotes on Question 1
 
 [^1]: Tan et al. (2014), Introduction to Data Mining, Chapter 5, Section 5.7, p. 295, Class Imbalance Problem. CDS 303, Week 3-3: Imbalanced Class Problem (`week3_2_imbalanced_classes.pdf`), Slides 3 and 7.
 
@@ -79,7 +78,6 @@ I would start with logistic regression and compare all three models using cross-
 
 If random forest gives much better results, I would consider using it. Otherwise, I would prefer a simpler model because understanding loan decisions is also important.
 
-### Footnotes on Question 2
 
 [^8]: Tan et al. (2014), Introduction to Data Mining, Chapter 4, Section 4.2, p. 148; p. 153, Figure 4.6. CDS 303, Week 2-2: Classification – Basic Concepts and Techniques (`week2_2_basic_classification.pdf`), Slides 4–5 and 12.
 
@@ -131,7 +129,7 @@ In Example 8.13, both SSE and the average silhouette coefficient suggest 10 clus
 
 I would also repeat K-means using different initial centroids. (Tan et al., 2014, pp. 502–504)[^21] For example, in an Airbnb analysis, I would check whether the clusters have meaningful differences in price and availability. I would not depend on only one score. I would choose k based on both the evaluation results and the meaning of the clusters.
 
-### Footnotes on Question 3
+
 [^15]: Tan et al. (2014), Introduction to Data Mining, Chapter 8, Section 8.5, p. 535, Unsupervised and Supervised Cluster Evaluation. CDS 303, Week 13-2: Cluster Analysis (`week13_2_cluster_analysis (2).pdf`), Slides 18–19.
 
 [^16]: Tan et al. (2014), Chapter 2, pp. 64–65, Normalization or Standardization; Chapter 8, p. 497, Algorithm 8.1. CDS 303, Week 1-2: Data (`week1_2_data.pdf`), Slide 47; Week 13-1: Cluster Analysis (`week13_1_cluster_analysis (1).pdf`), Slides 13–16.
@@ -168,7 +166,6 @@ Our Week 11 lecture also suggests collecting more training data and using domain
 
 After reducing the number of features, I would check the results again. For KNN, I would compare classification performance. For K-means, I would check cohesion and separation. (Tan et al., 2014, pp. 186–187, 535–537)[^28] I would keep fewer features if they give useful results. I do not think using every available feature is always necessary.
 
-### Footnotes on Question 4
 
 [^22]: Tan et al. (2014), Introduction to Data Mining, Chapter 5, Section 5.2, pp. 224–226, Nearest-Neighbor Classifiers; Chapter 8, p. 497, Algorithm 8.1. CDS 303, Week 4-2: Nearest Neighbor (`week4_2_knn-1.pdf`), Slides 3–5; Week 13-1: Cluster Analysis (`week13_1_cluster_analysis (1).pdf`), Slides 13–17.
 
@@ -220,7 +217,6 @@ One thing I would be careful about is that PCA does not use class labels to choo
 
 So, I would compare the classifier with and without PCA using validation data. I would check the final result on separate test data. (Tan et al., 2014, pp. 184, 186–187)[^37] I would not use PCA if it removes information that the classifier needs.
 
-### Footnotes on Question 5
 
 [^29]: Tan et al. (2014), Introduction to Data Mining, Chapter 2, p. 52, Linear Algebra Techniques for Dimensionality Reduction; Appendix B, Section B.1.1, pp. 685–686. CDS 303, Week 11-1: Dimensionality reduction (`week11_1_dimensionality_reduction.pdf`), Slides 9 and 13–15.
 
@@ -244,7 +240,7 @@ So, I would compare the classifier with and without PCA using validation data. I
 
 ## Appendix: AI-Generated Answers and Critiques
 
-* AI Tool: ChatGPT (OpenAI)
+AI Tool: ChatGPT (OpenAI)
 
 The AI was asked the same five interview questions. The original AI responses are included below, followed by a critique of each response.
 
@@ -408,3 +404,5 @@ Specific textbook pages and lecture slide numbers are provided in the footnotes.
 ### AI Use Statement
 
 ChatGPT (OpenAI) was used to help draft and revise the answers and critiques, check calculations, organize references, and generate the AI responses included in the appendix.
+
+### Footnotes
